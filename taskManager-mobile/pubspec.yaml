@@ -13,7 +13,7 @@ dependencies:
   # Client HTTP et interceptors (cahier des charges § 3.2 & § 3.3)
   dio: ^5.11.1
   # Gestion d'état et injection de dépendances (cahier des charges § 3.2)
-  provider: ^6.1.5+1
+  provider: ^6.1.6
   # Stockage sécurisé du token JWT (cahier des charges § 3.2)
   flutter_secure_storage: ^11.2.0
   # Formatage des dates (cahier des charges § 3.2)
